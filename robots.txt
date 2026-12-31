@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wajibatisa.github.io/wajibatisa/sitemap.xml
